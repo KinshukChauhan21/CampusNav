@@ -1,8 +1,10 @@
 const API_BASE =
   import.meta.env.VITE_API_BASE ||
-  (typeof window !== 'undefined'
-    ? `${window.location.protocol}//${window.location.hostname}:5000/api`
-    : 'http://localhost:5000/api');
+  (import.meta.env.PROD && typeof window !== 'undefined'
+    ? `${window.location.origin}/api`
+    : typeof window !== 'undefined'
+      ? `${window.location.protocol}//${window.location.hostname}:5000/api`
+      : 'http://localhost:5000/api');
 
 export async function fetchLocations(params = {}) {
   const query = new URLSearchParams();
