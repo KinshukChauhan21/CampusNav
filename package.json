@@ -1,0 +1,23 @@
+{
+  "name": "campusnav-gcet-root",
+  "version": "1.0.0",
+  "description": "CampusNav: QR-Based Interactive Campus Navigation Application for GCET Knowledge Park-II",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "dev": "node runDev.js"
+  },
+  "keywords": [
+    "campus-navigation",
+    "dijkstra",
+    "qr-code",
+    "gcet",
+    "mern"
+  ],
+  "author": "GCET CampusNav Team"
+}
